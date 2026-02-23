@@ -1,0 +1,81 @@
+class BankAccount {
+
+    private String AccountNumber;
+    private String Holdername;
+    private double balance;
+    private String AccountType;
+    private String BankName;
+    private String BranchName;
+    private String IFSC;
+    public void setAccountNumber(String a){
+        this.AccountNumber =a;
+    }
+    public void setHoldername(String b){
+        this.Holdername =b;
+    }
+    public void setbalance(double c){
+        this.balance =c;
+    }
+    public void setAccountType(String d){
+        this.AccountType =d;
+    }
+    public void setBankName(String e){
+         this.BankName=e;
+    }
+    public void setBranchName(String f){
+         this.BranchName=f;
+    }
+    public void setIFSC(String g){
+         this.IFSC=g;
+    }
+    public String getAccountNumber(){
+        return AccountNumber;
+    }
+    public String getHoldername(){
+        return Holdername;
+    }
+    public double getbalance(){
+    return balance;
+}
+     public String getAccountType(){
+        return AccountType;
+    }
+     public String getBankName(){
+        return BankName;
+    }
+    public String getBranchName(){
+        return BranchName;
+    }
+     public String getIFSC(){
+        return IFSC;
+    }
+    public void display() {
+        System.out.println("Account Details");
+        System.out.println("Account Number: " + AccountNumber);
+        System.out.println("Account Holder Name: " + Holdername);
+        System.out.println("Account Type: " + AccountType);
+        System.out.println("Bank Name: " + BankName);
+        System.out.println("Branch Name: " + BranchName);
+        System.out.println("IFSC Code: " + IFSC);
+        System.out.printf("Balance: $%.2f\n", balance);
+    }
+    void deposit(double amount) {
+        if (amount <= 0) {
+            System.out.println("Invalid Transaction");
+        } else {
+            balance += amount;
+            System.out.printf("Deposit Successful. Updated Balance: $%.2f\n", balance);
+        }
+    }
+
+    void withdraw(double amount) {
+        if (amount <= 0 || balance < amount) {
+            System.out.println("Invalid Transaction");
+        } else {
+            balance -= amount;
+            System.out.printf("Withdrawal Successful. Updated Balance: $%.2f\n", balance);
+        }
+    }
+}
+
+ 
