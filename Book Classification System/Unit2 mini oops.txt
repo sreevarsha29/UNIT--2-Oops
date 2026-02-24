@@ -1,0 +1,40 @@
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter book type (1-Science, 2-Fiction, 3-Mathematics, 4-Java):");
+        int choice = sc.nextInt();
+        sc.nextLine();
+
+        System.out.println("Enter book title:");
+        String title = sc.nextLine();
+
+        System.out.println("Enter author name:");
+        String author = sc.nextLine();
+
+        Book book;
+
+        if (choice == 1) {
+            book = new ScienceBook(title, author);
+        } 
+        else if (choice == 2) {
+            book = new FictionBook(title, author);
+        } 
+        else if (choice == 3) {
+            book = new MathematicsBook(title, author);
+        } 
+        else if (choice == 4) {
+            book = new JavaBook(title, author);
+        } 
+        else {
+            System.out.println("Invalid choice");
+            return;
+        }
+
+        book.displayInfo();
+    }
+}

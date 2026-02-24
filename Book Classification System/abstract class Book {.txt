@@ -1,0 +1,68 @@
+abstract class Book {
+
+    protected String title;
+    protected String author;
+
+    Book(String title, String author) {
+        this.title = title;
+        this.author = author;
+    }
+
+    abstract void displayInfo();
+}
+
+class ScienceBook extends Book {
+
+    ScienceBook(String title, String author) {
+        super(title, author);
+    }
+
+    void displayInfo() {
+        System.out.println("Book Type: Science Book");
+        System.out.println("Title: " + title);
+        System.out.println("Author: " + author);
+        System.out.println("Category: Educational");
+    }
+}
+
+class FictionBook extends Book {
+
+    FictionBook(String title, String author) {
+        super(title, author);
+    }
+
+    void displayInfo() {
+        System.out.println("Book Type: Fiction Book");
+        System.out.println("Title: " + title);
+        System.out.println("Author: " + author);
+        System.out.println("Category: Entertainment");
+    }
+}
+
+class MathematicsBook extends Book {
+
+    MathematicsBook(String title, String author) {
+        super(title, author);
+    }
+
+    void displayInfo() {
+        System.out.println("Book Type: Mathematics Book");
+        System.out.println("Title: " + title);
+        System.out.println("Author: " + author);
+        System.out.println("Category: Academic");
+    }
+}
+
+class JavaBook extends Book {
+
+    JavaBook(String title, String author) {
+        super(title, author);
+    }
+
+    void displayInfo() {
+        System.out.println("Book Type: Java Book");
+        System.out.println("Title: " + title);
+        System.out.println("Author: " + author);
+        System.out.println("Category: Programming");
+    }
+}
